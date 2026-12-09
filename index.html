@@ -300,6 +300,79 @@
     margin-bottom: 0;
 }
 
+/* Research and Publications Layout */
+
+#research .grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    align-items: stretch;
+}
+
+#research .card {
+    display: flex;
+    flex-direction: column;
+    overflow-wrap: anywhere;
+}
+
+#research .research-status {
+    display: inline-block;
+    align-self: flex-start;
+    padding: 5px 12px;
+    border-radius: 20px;
+    font-size: 0.85rem;
+    font-weight: 600;
+    margin-bottom: 14px;
+}
+
+#research .published {
+    background: rgba(34, 197, 94, 0.12);
+    color: #86efac;
+    border: 1px solid rgba(34, 197, 94, 0.25);
+}
+
+#research .under-review {
+    background: rgba(245, 158, 11, 0.12);
+    color: #fbbf24;
+    border: 1px solid rgba(245, 158, 11, 0.25);
+}
+
+#research .in-press {
+    background: rgba(59, 130, 246, 0.12);
+    color: #93c5fd;
+    border: 1px solid rgba(59, 130, 246, 0.25);
+}
+
+#research .publication-footer {
+    margin-top: auto;
+    padding-top: 20px;
+}
+
+#research .publication-doi {
+    font-size: 0.85rem;
+    color: #94a3b8;
+    overflow-wrap: anywhere;
+}
+
+#research .publication-link {
+    display: inline-block;
+    color: #38bdf8;
+    font-weight: 600;
+    text-decoration: none;
+    margin-top: 8px;
+}
+
+#research .publication-link:hover {
+    text-decoration: underline;
+}
+
+/* Responsive layout for mobile devices */
+
+@media (max-width: 700px) {
+    #research .grid {
+        grid-template-columns: 1fr;
+    }
+}
+
   </style>
 </head>
 
@@ -370,84 +443,213 @@
     </div>
   </section>
 
-  <section id="research">
-    <h2 class="section-title">Research & Publications</h2>
-    <p class="section-subtitle">
-      Published and ongoing research work in computer vision, cloud systems, mathematical computing,
-      and applied engineering.
-    </p>
+ 
+<section id="research">
 
-    <div class="grid">
-      <div class="card">
-        <h3>Masked Face Detection Using Fusion of CNN, Geometric Features, and Logistic Regression</h3>
-        <p>
-          Published at ICICML 2025. The work explores hybrid feature fusion for masked face detection
-          using deep learning and geometric feature-based analysis.
-        </p>
-        <p><strong>Publisher:</strong> IEEE</p>
-        <p><strong>DOI:</strong> 10.1109/ICICML67980.2025.11333472</p>
-        <div class="tags">
-          <span class="tag">Python</span>
-          <span class="tag">Computer Vision</span>
-          <span class="tag">CNN</span>
-          <span class="tag">IEEE</span>
-        </div>
-      </div>
+  <h2 class="section-title">Research &amp; Publications</h2>
 
-      <div class="card">
-        <h3>Automated Illegal Parking Fine System Using YOLOv8 and PaddleOCR on the Cloud</h3>
-        <p>
-          Published at ICSCIS 2026. The system detects illegally parked vehicles using YOLOv8,
-          OCR-based license plate recognition, and cloud processing.
-        </p>
-        <p><strong>Publisher:</strong> IEEE</p>
-        <p><strong>DOI:</strong> 10.1109/ICSCIS69190.2026.11453485</p>
-        <div class="tags">
-          <span class="tag">Python</span>
-          <span class="tag">YOLOv8</span>
-          <span class="tag">PaddleOCR</span>
-          <span class="tag">Cloud</span>
-        </div>
-      </div>
-
-      <div class="card">
-  <h3>Performance Analysis of a Probabilistic Model for Large-Scale Workload Handling in Cloud-Edge Systems</h3>
-
-  <p><strong>Status:</strong> Submitted to SN Computer Science, Springer Nature — Under Review</p>
-
-  <p>
-    Proposed a queue-aware cloud-edge workload model using M/M/c/K queueing and simulation
-    to compare edge-only, cloud-only, hybrid, and deadline-aware hybrid processing.
+  <p class="section-subtitle">
+    Published and ongoing research in computer vision,
+    cloud computing, mathematical modelling, and applied
+    engineering.
   </p>
 
-  <div class="tags">
-    <span class="tag">Under Review</span>
-    <span class="tag">Springer Nature</span>
-    <span class="tag">Cloud-Edge</span>
-    <span class="tag">Queueing Model</span>
-    <span class="tag">Simulation</span>
-  </div>
-</div>
-      
+  <div class="grid">
+
+    <!-- Publication 1: Masked Face Verification -->
+
     <div class="card">
-  <h3>A Hybrid Symbolic–Numerical Model for Solving and Simulating Recurrence Relations</h3>
 
-  <p><strong>Status:</strong> IEEE Proceedings — In Press</p>
+      <span class="research-status published">
+        Published
+      </span>
 
-  <p>
-    Developed a Python-based solve-or-simulate framework that classifies recurrence relations,
-    derives closed-form solutions where possible, verifies outputs, and uses simulation fallback
-    for nonlinear or unsupported cases.
-  </p>
+      <h3>
+        Masked Face Verification Using CNN and
+        Geometric-Iris Fusion Techniques
+      </h3>
 
-  <div class="tags">
-    <span class="tag">IEEE In Press</span>
-    <span class="tag">Python</span>
-    <span class="tag">Symbolic Computing</span>
-    <span class="tag">Simulation</span>
+      <p style="color: #60a5fa; font-weight: 600;">
+        IEEE | ICICML 2025
+      </p>
+
+      <p>
+        Proposed a hybrid facial verification methodology
+        combining CNN-based facial embeddings, geometric
+        eye features, Mahalanobis distance, and iris texture
+        analysis through logistic regression to improve
+        verification performance under facial occlusion.
+      </p>
+
+      <div class="tags">
+        <span class="tag">Python</span>
+        <span class="tag">Computer Vision</span>
+        <span class="tag">CNN</span>
+        <span class="tag">Feature Fusion</span>
+        <span class="tag">Machine Learning</span>
+      </div>
+
+      <div class="publication-footer">
+
+        <p class="publication-doi">
+          DOI: 10.1109/ICICML67980.2025.11333472
+        </p>
+
+        <a class="publication-link"
+           href="https://doi.org/10.1109/ICICML67980.2025.11333472"
+           target="_blank"
+           rel="noopener noreferrer">
+          View IEEE Publication &#8599;
+        </a>
+
+      </div>
+
+    </div>
+
+
+    <!-- Publication 2: Illegal Parking Detection -->
+
+    <div class="card">
+
+      <span class="research-status published">
+        Published
+      </span>
+
+      <h3>
+        Automated Illegal Parking Fine System Using
+        YOLOv8 and PaddleOCR on the Cloud
+      </h3>
+
+      <p style="color: #60a5fa; font-weight: 600;">
+        IEEE | ICSCIS 2026
+      </p>
+
+      <p>
+        Developed a cloud-assisted computer vision framework
+        for detecting potential parking violations using
+        YOLOv8-based vehicle detection, PaddleOCR-based
+        license plate recognition, comparative video
+        processing, and cloud infrastructure.
+      </p>
+
+      <div class="tags">
+        <span class="tag">Python</span>
+        <span class="tag">YOLOv8</span>
+        <span class="tag">PaddleOCR</span>
+        <span class="tag">AWS</span>
+        <span class="tag">Computer Vision</span>
+      </div>
+
+      <div class="publication-footer">
+
+        <p class="publication-doi">
+          DOI: 10.1109/ICSCIS69190.2026.11453485
+        </p>
+
+        <a class="publication-link"
+           href="https://doi.org/10.1109/ICSCIS69190.2026.11453485"
+           target="_blank"
+           rel="noopener noreferrer">
+          View IEEE Publication &#8599;
+        </a>
+
+      </div>
+
+    </div>
+
+
+    <!-- Publication 3: Cloud-Edge Systems -->
+
+    <div class="card">
+
+      <span class="research-status under-review">
+        Under Review
+      </span>
+
+      <h3>
+        Performance Analysis of a Probabilistic Model
+        for Large-Scale Workload Handling in Cloud-Edge Systems
+      </h3>
+
+      <p style="color: #60a5fa; font-weight: 600;">
+        SN Computer Science | Springer Nature
+      </p>
+
+      <p>
+        Proposed a queue-aware cloud-edge workload management
+        model using finite-capacity M/M/c/K queueing and
+        simulation to evaluate edge-only, cloud-only,
+        threshold-based hybrid, and deadline-aware hybrid
+        workload processing strategies under different
+        operating conditions.
+      </p>
+
+      <div class="tags">
+        <span class="tag">Cloud-Edge Computing</span>
+        <span class="tag">Queueing Theory</span>
+        <span class="tag">Distributed Systems</span>
+        <span class="tag">Simulation</span>
+        <span class="tag">Workload Offloading</span>
+      </div>
+
+      <div class="publication-footer">
+
+        <p class="publication-doi">
+          Manuscript under peer review
+        </p>
+
+      </div>
+
+    </div>
+
+
+    <!-- Publication 4: Recurrence Relations -->
+
+    <div class="card">
+
+      <span class="research-status in-press">
+        In Press
+      </span>
+
+      <h3>
+        A Hybrid Symbolic–Numerical Model for
+        Solving and Simulating Recurrence Relations
+      </h3>
+
+      <p style="color: #60a5fa; font-weight: 600;">
+        IEEE Conference Proceedings
+      </p>
+
+      <p>
+        Developed a Python-based solve-or-simulate framework
+        for recurrence relation classification, closed-form
+        solution derivation, numerical verification, and
+        simulation-based analysis of nonlinear or
+        symbolically unsupported recurrence relations.
+      </p>
+
+      <div class="tags">
+        <span class="tag">Python</span>
+        <span class="tag">Symbolic Computing</span>
+        <span class="tag">Numerical Methods</span>
+        <span class="tag">Mathematical Modelling</span>
+        <span class="tag">Simulation</span>
+      </div>
+
+      <div class="publication-footer">
+
+        <p class="publication-doi">
+          Publication forthcoming
+        </p>
+
+      </div>
+
+    </div>
+
   </div>
-</div>
-  </section>
+
+</section>
+
 
   
 <section id="projects">
