@@ -373,6 +373,218 @@
     }
 }
 
+/* ==============================
+   HERO SECTION UPGRADE
+   ============================== */
+
+.ap-hero-layout {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 260px;
+    align-items: center;
+    gap: 30px 48px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.ap-hero-copy h1 {
+    font-size: clamp(2.3rem, 5vw, 3.8rem);
+    line-height: 1.2;
+    margin: 20px 0 16px;
+}
+
+.ap-hero-copy h1 span {
+    color: #38bdf8;
+}
+
+.ap-hero-badge {
+    display: inline-block;
+    padding: 8px 16px;
+    border: 1px solid #38bdf8;
+    border-radius: 30px;
+    color: #38bdf8;
+    font-size: 0.9rem;
+}
+
+.ap-hero-subtitle {
+    font-size: 1.3rem;
+    color: #cbd5e1;
+    margin-bottom: 20px;
+}
+
+.ap-hero-description {
+    color: #cbd5e1;
+    font-size: 1.05rem;
+    line-height: 1.8;
+}
+
+.ap-hero-photo {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.ap-hero-photo img {
+    display: block;
+    width: 100%;
+    max-width: 260px;
+    aspect-ratio: 1 / 1;
+    object-fit: cover;
+    object-position: center;
+    border-radius: 50%;
+    border: 3px solid #38bdf8;
+    box-shadow:
+        0 0 25px rgba(56, 189, 248, 0.20),
+        0 0 60px rgba(56, 189, 248, 0.08);
+}
+
+
+/* Achievement counters */
+
+.ap-hero-stats {
+    grid-column: 1 / -1;
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 20px;
+}
+
+.ap-stat-card {
+    background: rgba(30, 41, 59, 0.85);
+    border: 1px solid #334155;
+    border-radius: 16px;
+    padding: 20px 24px;
+}
+
+.ap-stat-number {
+    display: block;
+    font-size: 2.4rem;
+    line-height: 1.2;
+    font-weight: 700;
+    color: #38bdf8;
+    margin-bottom: 6px;
+}
+
+.ap-stat-label {
+    font-size: 0.95rem;
+    color: #cbd5e1;
+}
+
+.ap-stat-detail {
+    display: block;
+    font-size: 0.8rem;
+    color: #94a3b8;
+    margin-top: 6px;
+}
+
+
+/* Hero navigation buttons */
+
+.ap-hero-actions {
+    grid-column: 1 / -1;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 14px;
+}
+
+.ap-hero-actions .ap-action {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 12px 22px;
+    border-radius: 10px;
+    border: 1px solid #38bdf8;
+    color: #38bdf8;
+    text-decoration: none;
+    font-weight: 600;
+    transition: background 0.2s ease, color 0.2s ease;
+}
+
+.ap-hero-actions .ap-action-primary,
+.ap-hero-actions .ap-action:hover {
+    background: #38bdf8;
+    color: #020617;
+}
+
+
+/* ==============================
+   ABOUT ME SECTION UPGRADE
+   ============================== */
+
+.ap-about-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 24px;
+    align-items: stretch;
+}
+
+.ap-about-grid .card {
+    display: flex;
+    flex-direction: column;
+}
+
+.ap-about-icon {
+    display: block;
+    width: 30px;
+    height: 30px;
+    color: #38bdf8;
+    margin-bottom: 12px;
+}
+
+.ap-cgpa {
+    font-size: 2rem;
+    font-weight: 700;
+    color: #38bdf8;
+}
+
+.ap-cgpa-scale {
+    font-size: 1rem;
+    font-weight: 400;
+    color: #94a3b8;
+}
+
+.ap-about-grid .tags {
+    margin-top: auto;
+    padding-top: 14px;
+}
+
+
+/* ==============================
+   MOBILE RESPONSIVENESS
+   ============================== */
+
+@media (max-width: 768px) {
+
+    .ap-hero-layout {
+        grid-template-columns: 1fr;
+        gap: 24px;
+    }
+
+    .ap-hero-photo img {
+        max-width: 210px;
+    }
+
+    .ap-about-grid {
+        grid-template-columns: 1fr;
+    }
+
+}
+
+@media (max-width: 480px) {
+
+    .ap-hero-stats {
+        grid-template-columns: 1fr;
+        gap: 12px;
+    }
+
+    .ap-stat-card {
+        padding: 16px 20px;
+    }
+
+    .ap-hero-actions .ap-action {
+        flex: 1 1 40%;
+    }
+
+}
+
   </style>
 </head>
 
@@ -391,16 +603,108 @@
   </nav>
 
   <header>
-    <div class="hero">
-      <span class="badge">B.Tech Computer Engineering Student</span>
-      <h1>Hi, I’m <span class="highlight">Aryan Paode</span></h1>
-      <div class="subtitle">Applied AI | Computer Vision | Cloud & Networking | Systems Research</div>
-      <p>
-        Computer Engineering undergraduate at NMIMS University with hands-on experience in AI,
-        computer vision, OCR pipelines, cloud-deployed systems, and research-driven engineering.
-        I am interested in building practical systems that combine software, cloud infrastructure,
-        networking, and intelligent automation.
-      </p>
+   
+<div class="ap-hero-layout">
+
+  <!-- Introduction -->
+
+  <div class="ap-hero-copy">
+
+    <span class="ap-hero-badge">
+      Computer Engineering Undergraduate | NMIMS
+    </span>
+
+    <h1>Hi, I'm <span>Aryan Paode</span></h1>
+
+    <p class="ap-hero-subtitle">
+      Applied AI | Computer Vision | Cloud &amp; Networking |
+      Systems Research
+    </p>
+
+    <p class="ap-hero-description">
+      Computer Engineering undergraduate and IEEE-published
+      researcher with hands-on experience in intelligent
+      software systems, computer vision, cloud infrastructure,
+      and enterprise IT. Interested in translating research
+      into practical engineering solutions that combine
+      software development, networking, and intelligent
+      automation.
+    </p>
+
+  </div>
+
+
+  <!-- Professional Photograph -->
+
+  <div class="ap-hero-photo">
+
+    <img src="./profile.jpg"
+         alt="Professional photograph of Aryan Paode"
+         width="260"
+         height="260">
+
+  </div>
+
+
+  <!-- Research and Project Achievements -->
+
+  <div class="ap-hero-stats">
+
+    <div class="ap-stat-card">
+      <span class="ap-stat-number">02</span>
+      <span class="ap-stat-label">IEEE Publications</span>
+      <span class="ap-stat-detail">
+        Published conference research
+      </span>
+    </div>
+
+    <div class="ap-stat-card">
+      <span class="ap-stat-number">02</span>
+      <span class="ap-stat-label">Additional Research Papers</span>
+      <span class="ap-stat-detail">
+        One in press and one under review
+      </span>
+    </div>
+
+    <div class="ap-stat-card">
+      <span class="ap-stat-number">06</span>
+      <span class="ap-stat-label">Featured Projects</span>
+      <span class="ap-stat-detail">
+        Research and engineering implementations
+      </span>
+    </div>
+
+  </div>
+
+
+  <!-- Navigation and Professional Links -->
+
+  <div class="ap-hero-actions">
+
+    <a href="#projects"
+       class="ap-action ap-action-primary">
+      View Projects
+    </a>
+
+    <a href="#research" class="ap-action">
+      View Research
+    </a>
+
+    <a href="https://github.com/gratedcarrot"
+       class="ap-action"
+       target="_blank"
+       rel="noopener noreferrer">
+      GitHub &#8599;
+    </a>
+
+    <a href="#contact" class="ap-action">
+      Contact Me
+    </a>
+
+  </div>
+
+</div>
+
 
       <div class="buttons">
         <a href="#projects" class="btn primary">View Projects</a>
@@ -410,38 +714,194 @@
     </div>
   </header>
 
-  <section id="about">
-    <h2 class="section-title">About Me</h2>
-    <p class="section-subtitle">
-      I am currently pursuing B.Tech in Computer Engineering at Mukesh Patel School of Technology
-      Management & Engineering, NMIMS University, Mumbai. My academic and project work focuses on
-      applied AI, cloud computing, computer vision, networking, and enterprise IT systems.
-    </p>
+  
+<section id="about">
 
-    <div class="grid">
-      <div class="card">
-        <h3>Education</h3>
-        <p><strong>B.Tech Integrated, Computer Engineering</strong></p>
-        <p>MPSTME, NMIMS University, Mumbai</p>
-        <p>Expected Graduation: May 2028</p>
-        <p>Current CGPA: 3.48 / 4.00</p>
-      </div>
+  <h2 class="section-title">About Me</h2>
 
-      <div class="card">
-        <h3>Current Direction</h3>
-        <p>
-          Building a profile around applied AI, cloud/network infrastructure,
-          enterprise systems, and research-backed technical development.
-        </p>
-        <div class="tags">
-          <span class="tag">AI</span>
-          <span class="tag">Cloud</span>
-          <span class="tag">Networking</span>
-          <span class="tag">Research</span>
-        </div>
-      </div>
+  <p class="section-subtitle">
+    My academic background, research interests, industry
+    exposure, and ongoing technical development as a
+    Computer Engineering undergraduate.
+  </p>
+
+  <div class="ap-about-grid">
+
+    <!-- Education -->
+
+    <div class="card">
+
+      <svg class="ap-about-icon"
+           viewBox="0 0 24 24"
+           fill="none"
+           stroke="currentColor"
+           stroke-width="1.7"
+           stroke-linecap="round"
+           stroke-linejoin="round"
+           aria-hidden="true">
+        <path d="M22 10L12 5 2 10l10 5 10-5z"/>
+        <path d="M6 12v6c3 3 9 3 12 0v-6"/>
+        <path d="M22 10v6"/>
+      </svg>
+
+      <h3>Education</h3>
+
+      <p>
+        <strong>B.Tech Integrated, Computer Engineering</strong>
+      </p>
+
+      <p>
+        Mukesh Patel School of Technology Management &amp;
+        Engineering (MPSTME), NMIMS University, Mumbai
+      </p>
+
+      <p>
+        Expected Graduation: May 2028
+      </p>
+
+      <p>Current CGPA</p>
+
+      <!-- UPDATE CGPA HERE WHEN NEW RESULTS ARE DECLARED -->
+
+      <p>
+        <span class="ap-cgpa">3.48</span>
+        <span class="ap-cgpa-scale">/ 4.00</span>
+      </p>
+
     </div>
-  </section>
+
+
+    <!-- Research and Innovation -->
+
+    <div class="card">
+
+      <svg class="ap-about-icon"
+           viewBox="0 0 24 24"
+           fill="none"
+           stroke="currentColor"
+           stroke-width="1.7"
+           stroke-linecap="round"
+           stroke-linejoin="round"
+           aria-hidden="true">
+        <path d="M12 7v14"/>
+        <path d="M3 18V4c4-1 7 0 9 3 2-3 5-4 9-3v14
+                 c-4-1-7 0-9 3-2-3-5-4-9-3z"/>
+      </svg>
+
+      <h3>Research &amp; Innovation</h3>
+
+      <p>
+        Conducting applied research in computer vision,
+        cloud-edge computing, and mathematical modelling,
+        with two published IEEE conference papers, one
+        additional paper in press, and one journal
+        manuscript under peer review.
+      </p>
+
+      <p>
+        Interested in experimental evaluation,
+        computational modelling, reproducible research,
+        and intelligent engineering systems.
+      </p>
+
+      <div class="tags">
+        <span class="tag">IEEE</span>
+        <span class="tag">Applied Research</span>
+        <span class="tag">Computer Vision</span>
+        <span class="tag">Cloud-Edge Computing</span>
+        <span class="tag">Computational Modelling</span>
+      </div>
+
+    </div>
+
+
+    <!-- Industry Experience -->
+
+    <div class="card">
+
+      <svg class="ap-about-icon"
+           viewBox="0 0 24 24"
+           fill="none"
+           stroke="currentColor"
+           stroke-width="1.7"
+           stroke-linecap="round"
+           stroke-linejoin="round"
+           aria-hidden="true">
+        <rect x="3" y="7" width="18" height="14" rx="2"/>
+        <path d="M8 7V3h8v4"/>
+        <path d="M3 12h18"/>
+        <path d="M10 12v3h4v-3"/>
+      </svg>
+
+      <h3>Industry Experience</h3>
+
+      <p>
+        Gained practical exposure to enterprise IT
+        infrastructure and network operations through
+        an internship at Vishvaraj Environment Limited.
+      </p>
+
+      <p>
+        Experience includes infrastructure assessment,
+        VPN connectivity, firewall-based network access,
+        cloud and on-premises services, endpoint
+        protection, and backup practices.
+      </p>
+
+      <div class="tags">
+        <span class="tag">Enterprise IT</span>
+        <span class="tag">Networking</span>
+        <span class="tag">Cloud Infrastructure</span>
+        <span class="tag">Network Security</span>
+      </div>
+
+    </div>
+
+
+    <!-- Current Focus -->
+
+    <div class="card">
+
+      <svg class="ap-about-icon"
+           viewBox="0 0 24 24"
+           fill="none"
+           stroke="currentColor"
+           stroke-width="1.7"
+           aria-hidden="true">
+        <circle cx="12" cy="12" r="9"/>
+        <circle cx="12" cy="12" r="5"/>
+        <circle cx="12" cy="12" r="1"/>
+      </svg>
+
+      <h3>Current Focus</h3>
+
+      <p>
+        Developing technical capabilities in enterprise
+        networking, cybersecurity, distributed computing,
+        and intelligent software systems.
+      </p>
+
+      <p>
+        Currently preparing for Cisco CCNA while
+        strengthening practical routing and switching,
+        data structures, algorithms, and software
+        engineering skills.
+      </p>
+
+      <div class="tags">
+        <span class="tag">CCNA Preparation</span>
+        <span class="tag">Cybersecurity</span>
+        <span class="tag">Distributed Systems</span>
+        <span class="tag">Artificial Intelligence</span>
+        <span class="tag">Software Engineering</span>
+      </div>
+
+    </div>
+
+  </div>
+
+</section>
+
 
  
 <section id="research">
