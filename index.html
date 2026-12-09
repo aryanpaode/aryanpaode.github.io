@@ -4,6 +4,8 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Aryan Paode | Portfolio</title>
+  <meta name="description" content="Aryan Paode, Computer Engineering undergraduate and IEEE-published researcher. Explore applied AI, computer vision, cloud computing, networking, research and software engineering projects." />
+  <link rel="canonical" href="https://aryanpaode.github.io/" />
   <meta property="og:title" content="Aryan Paode | Portfolio" />
 <meta property="og:description" content="Applied AI, Computer Vision, Cloud & Networking, and Systems Research portfolio." />
 <meta property="og:type" content="website" />
@@ -428,6 +430,7 @@
     width: 100%;
     max-width: 260px;
     aspect-ratio: 1 / 1;
+    height: auto;
     object-fit: cover;
     object-position: center;
     border-radius: 50%;
@@ -619,12 +622,32 @@
     }
 }
 
+  /* Final accessibility and mobile navigation refinements */
+@media (max-width: 700px) {
+    section[id] {
+        scroll-margin-top: 80px;
+    }
+    .grid {
+        grid-template-columns: repeat(auto-fit, minmax(min(280px, 100%), 1fr));
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    * {
+        scroll-behavior: auto !important;
+        transition: none !important;
+    }
+    .card:hover, .btn:hover {
+        transform: none;
+    }
+}
+
   </style>
 </head>
 
 <body>
 
-  <nav>
+  <nav aria-label="Main navigation">
     <div class="logo">Aryan Paode</div>
     <ul>
       <li><a href="#about">About</a></li>
@@ -1180,6 +1203,7 @@
 
       <p style="margin-top: 18px;">
         <a href="https://github.com/gratedcarrot/Illegal-Parking-Detection-code"
+           aria-label="View GitHub Repository: Illegal Parking Detection System"
            target="_blank" rel="noopener noreferrer"
            style="color: #38bdf8; font-weight: bold;">
           View GitHub Repository &#8599;
@@ -1214,6 +1238,7 @@
 
       <p style="margin-top: 18px;">
         <a href="https://github.com/gratedcarrot/Masked-face-detection-code"
+           aria-label="View GitHub Repository: Masked Face Verification"
            target="_blank" rel="noopener noreferrer"
            style="color: #38bdf8; font-weight: bold;">
           View GitHub Repository &#8599;
@@ -1245,6 +1270,7 @@
 
       <p style="margin-top: 18px;">
         <a href="https://github.com/aryanpaode/groundlens-rag"
+           aria-label="View GitHub Repository: GroundLens RAG"
            target="_blank" rel="noopener noreferrer"
            style="color: #38bdf8; font-weight: bold;">
           View GitHub Repository &#8599;
@@ -1274,6 +1300,7 @@
 
       <p style="margin-top: 18px;">
         <a href="https://github.com/aryanpaode/Deleting-Digital-Footprints-Using-AI"
+           aria-label="View GitHub Repository: Deleting Digital Footprints Using AI"
            target="_blank" rel="noopener noreferrer"
            style="color: #38bdf8; font-weight: bold;">
           View GitHub Repository &#8599;
@@ -1304,6 +1331,7 @@
 
       <p style="margin-top: 18px;">
         <a href="https://github.com/aryanpaode/PortfolioForge-AI"
+           aria-label="View GitHub Repository: PortfolioForge AI"
            target="_blank" rel="noopener noreferrer"
            style="color: #38bdf8; font-weight: bold;">
           View GitHub Repository &#8599;
@@ -1335,6 +1363,7 @@
 
       <p style="margin-top: 18px;">
         <a href="https://github.com/aryanpaode/FusionGuard"
+           aria-label="View GitHub Repository: FusionGuard"
            target="_blank" rel="noopener noreferrer"
            style="color: #38bdf8; font-weight: bold;">
           View GitHub Repository &#8599;
