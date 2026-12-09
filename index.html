@@ -585,6 +585,40 @@
 
 }
 
+/* Contact section - 2 x 2 layout */
+
+#contact .grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 24px;
+}
+
+#contact .card {
+    overflow-wrap: anywhere;
+}
+
+#contact .contact-label {
+    color: #94a3b8;
+    font-size: 0.95rem;
+    margin-bottom: 12px;
+}
+
+#contact .contact-link {
+    color: #38bdf8;
+    font-weight: 600;
+    text-decoration: none;
+}
+
+#contact .contact-link:hover {
+    text-decoration: underline;
+}
+
+@media (max-width: 700px) {
+    #contact .grid {
+        grid-template-columns: 1fr;
+    }
+}
+
   </style>
 </head>
 
@@ -1475,12 +1509,7 @@
       Internship, certifications, achievements, and extracurricular activities.
     </p>
 
-    <section id="experience">
-  <h2 class="section-title">Experience & Achievements</h2>
-  <p class="section-subtitle">
-    Internship experience, technical exposure, achievements, and extracurricular activities.
-  </p>
-
+    
   <div class="timeline">
 
     <div class="timeline-item">
@@ -1541,31 +1570,84 @@
 
   </section>
 
-  <section id="contact">
-    <h2 class="section-title">Contact</h2>
-    <p class="section-subtitle">
-      Open to internship opportunities and technical collaborations in AI, cloud, networking,
-      computer vision, and systems engineering.
-    </p>
+ 
+<section id="contact">
 
-    <div class="grid">
-      <div class="card">
-        <h3>Email</h3>
-        <p><a href="mailto:aryanpaode@gmail.com">aryanpaode@gmail.com</a></p>
-      </div>
+  <h2 class="section-title">Let's Connect</h2>
 
-      <div class="card">
-        <h3>LinkedIn</h3>
-        <p><a href="https://www.linkedin.com/in/aryan-paode-878417390" target="_blank">linkedin.com/in/aryan-paode-878417390</a></p>
-      </div>
+  <p class="section-subtitle">
+    Open to internship opportunities, research collaborations,
+    and technical projects in artificial intelligence,
+    cloud computing, networking, computer vision,
+    and systems engineering.
+  </p>
 
-      <div class="card">
-        <h3>GitHub</h3>
-        <p><a href="https://github.com/gratedcarrot" target="_blank">github.com/gratedcarrot</a></p>
-        <p><a href="https://github.com/aryanpaode" target="_blank">github.com/aryanpaode</a></p>
-      </div>
+  <div class="grid">
+
+    <div class="card">
+      <h3>Email</h3>
+
+      <p class="contact-label">
+        Professional enquiries and collaborations
+      </p>
+
+      <a class="contact-link"
+         href="mailto:aryanpaode@gmail.com">
+        aryanpaode@gmail.com
+      </a>
     </div>
-  </section>
+
+
+    <div class="card">
+      <h3>LinkedIn</h3>
+
+      <p class="contact-label">
+        Professional networking and career opportunities
+      </p>
+
+      <a class="contact-link"
+         href="https://www.linkedin.com/in/aryan-paode-878417390"
+         target="_blank" rel="noopener noreferrer">
+        Connect on LinkedIn &#8599;
+      </a>
+    </div>
+
+
+    <div class="card">
+      <h3>Personal GitHub</h3>
+
+      <p class="contact-label">
+        Research implementations, reproducibility code,
+        and personal contributions
+      </p>
+
+      <a class="contact-link"
+         href="https://github.com/gratedcarrot"
+         target="_blank" rel="noopener noreferrer">
+        github.com/gratedcarrot &#8599;
+      </a>
+    </div>
+
+
+    <div class="card">
+      <h3>GitHub Project Portfolio</h3>
+
+      <p class="contact-label">
+        Curated engineering projects, intelligent applications,
+        and software development
+      </p>
+
+      <a class="contact-link"
+         href="https://github.com/aryanpaode"
+         target="_blank" rel="noopener noreferrer">
+        github.com/aryanpaode &#8599;
+      </a>
+    </div>
+
+  </div>
+
+</section>
+
 
   <footer>
     <p>© 2026 Aryan Paode. Built with HTML & CSS. Hosted on GitHub Pages.</p>
